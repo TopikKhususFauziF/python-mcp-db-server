@@ -1,0 +1,13 @@
+{
+	"servers": {
+		"python-db-server": {
+			"type": "stdio",
+			"command": "py",
+			"args": ["db_server.py"],
+			"env": {
+                "MDB_MCP_CONNECTION_STRING": "mongodb://localhost:27017/northwind"
+            }
+		}
+	},
+	"inputs": []
+}
